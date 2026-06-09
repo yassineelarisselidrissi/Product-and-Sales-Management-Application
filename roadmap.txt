@@ -1,0 +1,57 @@
+project/
+│
+├── app/
+│   ├── controllers/
+│   │   ├── AuthController.php
+│   │   ├── ProductController.php
+│   │   ├── SaleController.php
+│   │   ├── ReportController.php
+│   │   └── UserController.php
+│   │
+│   ├── models/
+│   │   ├── User.php
+│   │   ├── Product.php
+│   │   ├── Sale.php
+│   │   └── Report.php
+│   │
+│   └── views/
+│       ├── auth/
+│       ├── dashboard/
+│       ├── products/
+│       ├── sales/
+│       ├── reports/
+│       └── users/
+│
+├── public/
+│   ├── css/
+│   ├── js/
+│   ├── images/
+│   └── index.php
+│
+├── config/
+│   └── database.php
+│
+└── routes/
+    └── web.php
+
+
+🏠 Dashboard
+|
+|___📦 Produits
+|   ├ Ajouter 
+|   └ Liste Produits
+|
+|____💰 Ventes
+|    ├ Nouvelle Vente
+|    └ Historique
+|
+|____📊 Rapports
+|    ├ Journalier
+|  
+|    
+|
+|____👤 Utilisateurs
+|
+|____⚙️ Paramètres
+|
+|____🚪 Déconnexion
